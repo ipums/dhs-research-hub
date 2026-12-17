@@ -10,7 +10,22 @@
 <atom:link href="https://ipums.github.io/dhs-research-hub/index.xml" rel="self" type="application/rss+xml"/>
 <description>Understand population health in its environmental context</description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Mon, 26 Oct 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Introducing IHGIS to DHS geographic linkage variables</title>
+  <dc:creator>Devon Kristiansen</dc:creator>
+  <link>https://ipums.github.io/dhs-research-hub/posts/2026-12-18-ihgis-dhs-linkages/</link>
+  <description><![CDATA[ <a href="https://ihgis.ipums.org/">IPUMS IHGIS</a> assembles published census summary tables from population/housing and agricultural censuses around the world and makes them available at no charge in a consistent, analysis-ready structure with comprehensive metadata. Some summary data tables available through IHGIS describe the context of finer geographic detail than are typically available in public use microdata. ]]></description>
+  <category>Aggregate data</category>
+  <category>Contextual data</category>
+  <category>terra</category>
+  <category>R</category>
+  <category>IPUMS IHGIS</category>
+  <category>Demographic and Health Surveys</category>
+  <guid>https://ipums.github.io/dhs-research-hub/posts/2026-12-18-ihgis-dhs-linkages/</guid>
+  <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://ipums.github.io/dhs-research-hub/posts/2026-12-18-ihgis-dhs-linkages/images/probability_map.png" medium="image" type="image/png" height="103" width="144"/>
+</item>
 <item>
   <title>Investigating forest loss using vegetative indices</title>
   <dc:creator>Devon Kristiansen</dc:creator>
@@ -301,23 +316,6 @@
   <guid>https://ipums.github.io/dhs-research-hub/posts/2024-09-30-leaflet-pt2/</guid>
   <pubDate>Mon, 30 Sep 2024 05:00:00 GMT</pubDate>
   <media:content url="https://ipums.github.io/dhs-research-hub/posts/2024-09-30-leaflet-pt2/images/listing-img.png" medium="image" type="image/png" height="111" width="144"/>
-</item>
-<item>
-  <title>Using Leaflet for Exploratory Data Analysis: Part 1</title>
-  <dc:creator>Finn Roberts</dc:creator>
-  <link>https://ipums.github.io/dhs-research-hub/posts/2024-09-13-leaflet-pt1/</link>
-  <description><![CDATA[ An introduction to interactive mapping using the leaflet package ]]></description>
-  <category>Cartography</category>
-  <category>Population density</category>
-  <category>Urbanization</category>
-  <category>Longitudinal data</category>
-  <category>R</category>
-  <category>leaflet</category>
-  <category>terra</category>
-  <category>sf</category>
-  <guid>https://ipums.github.io/dhs-research-hub/posts/2024-09-13-leaflet-pt1/</guid>
-  <pubDate>Fri, 13 Sep 2024 05:00:00 GMT</pubDate>
-  <media:content url="https://ipums.github.io/dhs-research-hub/posts/2024-09-13-leaflet-pt1/images/listing-img.png" medium="image" type="image/png" height="91" width="144"/>
 </item>
 </channel>
 </rss>
